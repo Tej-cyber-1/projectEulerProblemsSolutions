@@ -20,8 +20,8 @@ print("differences Per 10s: ", differences, "\n")
 
 print("multiples: ", multiples)
 
-answer=sumsPer10s[-1]
-print("answer: ", answer)
+
+print("answer: ", sum) #answer 233168
 #
 #for i in range(10, 1000):
    # if i%3==0 or i%5==0:
